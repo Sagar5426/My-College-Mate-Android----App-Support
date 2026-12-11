@@ -13,6 +13,7 @@
   "hero.subtitle": "Đời sống đại học của bạn. Gọn gàng hơn.",
   "hero.description": "Cách thông minh hơn để quản lý chuyên cần, thời khóa biểu, ghi chú, bài tập và nhắc nhở học tập trên Android.",
   "badge.store.alt": "Tải trên Google Play",
+  "badge.appstore.alt": "Tải về trên App Store",
   "overview.title": "Tổng quan",
   "overview.description": "{app}MyCollegeMate{/app} tập hợp toàn bộ lịch trình học tập của bạn vào một nơi. Theo dõi chuyên cần theo từng môn, quét thời khóa biểu bằng Google Gemini AI, sắp xếp ghi chú và bài tập, sao lưu an toàn lên Google Drive và chia sẻ thời khóa biểu với bạn cùng lớp.",
   "overview.security": "{label}Lưu ý về bảo mật dữ liệu:{/label} Dữ liệu học tập chính được lưu cục bộ trên thiết bị của bạn trong cơ sở dữ liệu Android Room, kèm tùy chọn sao lưu Google Drive mã hóa AES-256 và chia sẻ thời khóa biểu do người dùng chủ động thực hiện.",

@@ -13,6 +13,7 @@
   "hero.subtitle": "Dein Studienalltag. Organisiert.",
   "hero.description": "Verwalte Anwesenheit, Stundenpläne, Notizen, Aufgaben und Erinnerungen smarter auf Android.",
   "badge.store.alt": "Bei Google Play holen",
+  "badge.appstore.alt": "Im App Store laden",
   "overview.title": "Überblick",
   "overview.description": "{app}MyCollegeMate{/app} bündelt deinen gesamten Studienalltag an einem Ort. Verfolge deine Anwesenheit pro Fach, scanne Stundenpläne mit Google Gemini AI, ordne Notizen und Aufgaben, sichere alles in Google Drive und teile Stundenpläne mit Kommilitonen.",
   "overview.security": "{label}Hinweis zur Datensicherheit:{/label} Deine wichtigsten Studiendaten bleiben lokal in einer Android-Room-Datenbank auf deinem Gerät, ergänzt durch optionale AES-256-verschlüsselte Google-Drive-Backups und von dir ausgelöstes Teilen von Stundenplänen.",

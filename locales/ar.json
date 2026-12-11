@@ -13,6 +13,7 @@
   "hero.subtitle": "حياتك الجامعية. منظّمة.",
   "hero.description": "طريقة أذكى لإدارة الحضور والجداول والملاحظات والواجبات والتنبيهات الدراسية على Android.",
   "badge.store.alt": "احصل عليه من Google Play",
+  "badge.appstore.alt": "تنزيل من App Store",
   "overview.title": "نظرة عامة",
   "overview.description": "يجمع {app}MyCollegeMate{/app} روتينك الدراسي في مكان واحد. تابع حضورك في كل مقرر، وامسح الجداول باستخدام Google Gemini AI، ونظّم ملاحظاتك وواجباتك، وأنشئ نسخًا احتياطية آمنة على Google Drive، وشارك جدول المحاضرات مع زملائك.",
   "overview.security": "{label}ملاحظة حول أمان البيانات:{/label} تبقى سجلاتك الدراسية الأساسية محفوظة محليًا على جهازك في قاعدة بيانات Android Room، مع خيار النسخ الاحتياطي المشفر بتقنية AES-256 على Google Drive ومشاركة الجدول بناءً على اختيارك.",

@@ -13,6 +13,7 @@
   "hero.subtitle": "Tu vida universitaria. Organizada.",
   "hero.description": "Una forma más inteligente de gestionar asistencia, horarios, apuntes, tareas y recordatorios académicos en Android.",
   "badge.store.alt": "Disponible en Google Play",
+  "badge.appstore.alt": "Descargar en el App Store",
   "overview.title": "Descripción general",
   "overview.description": "{app}MyCollegeMate{/app} reúne tu rutina académica en un solo lugar. Controla la asistencia por asignatura, escanea horarios con Google Gemini AI, organiza apuntes y tareas, haz copias de seguridad en Google Drive y comparte horarios con tus compañeros.",
   "overview.security": "{label}Nota sobre seguridad de los datos:{/label} Los registros académicos esenciales permanecen de forma local en tu dispositivo dentro de una base de datos Android Room, con copias opcionales cifradas con AES-256 en Google Drive y compartición de horarios iniciada por el usuario.",

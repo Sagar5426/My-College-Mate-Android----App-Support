@@ -13,6 +13,7 @@
   "hero.subtitle": "Twoje studia. Uporządkowane.",
   "hero.description": "Sprytniejszy sposób na zarządzanie frekwencją, planem zajęć, notatkami, zadaniami i przypomnieniami na Androidzie.",
   "badge.store.alt": "Pobierz z Google Play",
+  "badge.appstore.alt": "Pobierz z App Store",
   "overview.title": "Omówienie",
   "overview.description": "{app}MyCollegeMate{/app} gromadzi Twój akademicki harmonogram w jednym miejscu. Śledź frekwencję z poszczególnych przedmiotów, skanuj plany zajęć za pomocą Google Gemini AI, porządkuj notatki i zadania, twórz kopie zapasowe na Dysku Google i udostępniaj plan znajomym.",
   "overview.security": "{label}Bezpieczeństwo danych:{/label} Podstawowe dane akademickie pozostają lokalnie na Twoim urządzeniu w bazie Android Room, z opcjonalnymi kopiami zapasowymi na Dysku Google szyfrowanymi AES-256 oraz udostępnianiem planu inicjowanym przez użytkownika.",

@@ -13,6 +13,7 @@
   "hero.subtitle": "Üniversite hayatınız. Düzenli.",
   "hero.description": "Android’de devam durumunu, ders programlarını, notları, ödevleri ve akademik hatırlatıcıları yönetmenin daha akıllı yolu.",
   "badge.store.alt": "Google Play’den edinin",
+  "badge.appstore.alt": "App Store’dan indirin",
   "overview.title": "Genel bakış",
   "overview.description": "{app}MyCollegeMate{/app} akademik rutininizi tek yerde toplar. Ders bazında devam durumunu izleyin, Google Gemini AI ile ders programlarını tarayın, notları ve ödevleri düzenleyin, Google Drive’a güvenle yedekleyin ve programları sınıf arkadaşlarınızla paylaşın.",
   "overview.security": "{label}Veri Güvenliği Notu:{/label} Temel akademik kayıtlar cihazınızda Android Room veritabanında yerel olarak kalır; isteğe bağlı AES-256 şifreli Google Drive yedekleri ve kullanıcı tarafından başlatılan ders programı paylaşımı sunulur.",

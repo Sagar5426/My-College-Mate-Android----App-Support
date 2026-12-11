@@ -13,6 +13,7 @@
   "hero.subtitle": "Votre vie universitaire. Organisée.",
   "hero.description": "Une façon plus intelligente de gérer l’assiduité, les emplois du temps, les notes, les devoirs et les rappels sur Android.",
   "badge.store.alt": "Disponible sur Google Play",
+  "badge.appstore.alt": "Télécharger dans l’App Store",
   "overview.title": "Présentation",
   "overview.description": "{app}MyCollegeMate{/app} centralise votre routine universitaire au même endroit. Suivez l’assiduité par matière, numérisez vos emplois du temps avec Google Gemini AI, classez vos notes et devoirs, sauvegardez sur Google Drive et partagez vos emplois du temps avec vos camarades.",
   "overview.security": "{label}Note sur la sécurité des données :{/label} Vos dossiers universitaires essentiels restent stockés localement sur votre appareil dans une base de données Android Room, avec des sauvegardes Google Drive chiffrées en AES-256 en option et un partage d’emploi du temps déclenché par l’utilisateur.",

@@ -13,6 +13,7 @@
   "hero.subtitle": "Your college life. Organized.",
   "hero.description": "A smarter way to manage attendance, timetables, notes, assignments, and academic reminders on Android.",
   "badge.store.alt": "Get it on Google Play",
+  "badge.appstore.alt": "Download on the App Store",
   "overview.title": "Overview",
   "overview.description": "{app}MyCollegeMate{/app} brings your academic routine together in one place. Track subject-wise attendance, scan timetables with Google Gemini AI, organize study notes and assignments, back up safely to Google Drive, and share class schedules with classmates.",
   "overview.security": "{label}Note on Data Security:{/label} Core academic records remain locally on your device in an Android Room database, with optional AES-256 encrypted Google Drive backups and user-initiated timetable sharing.",

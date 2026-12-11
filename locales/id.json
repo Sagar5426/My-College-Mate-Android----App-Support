@@ -13,6 +13,7 @@
   "hero.subtitle": "Kehidupan kuliah Anda. Tertata rapi.",
   "hero.description": "Cara lebih cerdas untuk mengelola kehadiran, jadwal kuliah, catatan, tugas, dan pengingat akademik di Android.",
   "badge.store.alt": "Dapatkan di Google Play",
+  "badge.appstore.alt": "Unduh di App Store",
   "overview.title": "Ringkasan",
   "overview.description": "{app}MyCollegeMate{/app} menyatukan rutinitas akademik Anda di satu tempat. Pantau kehadiran per mata kuliah, pindai jadwal dengan Google Gemini AI, kelola catatan dan tugas, cadangkan dengan aman ke Google Drive, dan bagikan jadwal dengan teman sekelas.",
   "overview.security": "{label}Catatan Keamanan Data:{/label} Catatan akademik utama tetap tersimpan secara lokal di perangkat Anda dalam basis data Android Room, dilengkapi cadangan Google Drive terenkripsi AES-256 opsional dan fitur berbagi jadwal yang dimulai oleh pengguna.",

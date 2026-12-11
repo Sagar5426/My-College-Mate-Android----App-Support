@@ -13,6 +13,7 @@
   "hero.subtitle": "대학생활을 체계적으로.",
   "hero.description": "Android에서 출석, 시간표, 노트, 과제 및 학업 알림을 더 스마트하게 관리하세요.",
   "badge.store.alt": "Google Play에서 다운로드",
+  "badge.appstore.alt": "App Store에서 다운로드",
   "overview.title": "개요",
   "overview.description": "{app}MyCollegeMate{/app}는 대학 학업 일정을 한곳에 모아 관리해 줍니다. 과목별 출석 관리, Google Gemini AI 시간표 스캔, 학습 노트 및 과제 정리, Google 드라이브 안전 백업, 친구와의 시간표 공유 기능을 이용해 보세요.",
   "overview.security": "{label}데이터 보안 안내:{/label} 핵심 학업 기록은 기기 내 Android Room 데이터베이스에 로컬로 보관되며, 선택형 AES-256 암호화 Google 드라이브 백업과 사용자 요청에 따른 시간표 공유 기능을 제공합니다.",

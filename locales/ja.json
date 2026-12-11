@@ -13,6 +13,7 @@
   "hero.subtitle": "大学生活を、すっきり整理。",
   "hero.description": "Androidで出席状況、時間割、ノート、課題、学習リマインダーをよりスマートに管理できます。",
   "badge.store.alt": "Google Playで手に入れよう",
+  "badge.appstore.alt": "App Storeからダウンロード",
   "overview.title": "概要",
   "overview.description": "{app}MyCollegeMate{/app}は、大学生活のスケジュール管理をひとつにまとめます。科目ごとの出席管理、Google Gemini AIによる時間割スキャン、ノートや課題の整理、Google ドライブへの安全なバックアップ、同級生との時間割共有が可能です。",
   "overview.security": "{label}データの安全性について：{/label}主要な学業記録はお使いの端末内のAndroid Roomデータベースにローカル保存され、オプションのAES-256暗号化Google ドライブバックアップや、ユーザー操作による時間割共有に対応しています。",
