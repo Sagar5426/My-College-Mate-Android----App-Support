@@ -152,3 +152,15 @@
         applyLanguage(languageSelect.value, true);
     });
 })();
+
+function revealLinkedSection() {
+    const target = document.getElementById(location.hash.slice(1));
+    const section = target?.closest("details");
+    if (section) {
+        section.open = true;
+        target.scrollIntoView();
+    }
+}
+
+window.addEventListener("hashchange", revealLinkedSection);
+revealLinkedSection();

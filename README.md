@@ -128,7 +128,7 @@ For complete details about data collection and processing, refer to the app's pu
 
 Have a question, feedback, or a bug to report? Get in touch.
 
-- **Email:** [sagarjangra880@gmail.com](mailto:sagarjangra880@gmail.com)
+- **Email:** [mycollegemate.developer@gmail.com](mailto:mycollegemate.developer@gmail.com)
 - **Response time:** We aim to respond within 48 hours.
 
 When reporting a technical issue, include your Android version and a description of the problem. Avoid sharing passwords or other sensitive information.
